@@ -206,7 +206,7 @@ void AColorCharPaperZD::GrappleTick()
 			GetCapsuleComponent()->SetCapsuleHalfHeight(DefaultCapsuleHalfHeight/2); 
 			float TangentSpeed = TangentVel.Size();
 			FString Msg = FString::Printf(TEXT("Float Value: %f"), TangentSpeed);
-			GEngine->AddOnScreenDebugMessage(-1, 5, FColor::Red, Msg);
+			// GEngine->AddOnScreenDebugMessage(-1, 5, FColor::Red, Msg);
 			if (TangentSpeed < GrappleInitialSpeed)
 			{
 				TangentVel = TangentVel.GetSafeNormal() * GrappleInitialSpeed;
@@ -222,7 +222,7 @@ void AColorCharPaperZD::GrappleTick()
 
 void AColorCharPaperZD::GrappleStopped()
 {
-	UKismetSystemLibrary::PrintString( this,"GrappleStopped", true, true, FLinearColor::Green,5.f);
+	// UKismetSystemLibrary::PrintString( this,"GrappleStopped", true, true, FLinearColor::Green,5.f);
 	bIsGrappling = false;
 	GrappleLength = 0;
 	bIsGrappleInitiated = false;
